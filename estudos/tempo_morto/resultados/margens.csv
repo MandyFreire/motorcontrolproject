@@ -1,0 +1,37 @@
+L,controlador,estavel,Mst,margem_mais,margem_menos,J
+30,PID sem refazer a sintonia,1,2.99127,1.01,1,1.16455
+30,Smith com os ganhos sem tempo morto,1,1.76907,2.5,1,1.08553
+30,PID,1,1.59999,3,1,1.40011
+30,Smith + PI,1,1.47028,3,1,1.67417
+30,Smith + PID,1,1.60012,2.97,1,1.30354
+30,PID pela regra SIMC,1,2.27468,1.53,1,1.21136
+60,PID sem refazer a sintonia,1,161.163,0,1,8.5598
+60,Smith com os ganhos sem tempo morto,1,1.97212,1.61,1,0.940939
+60,PID,1,1.60006,2.82,1,1.27172
+60,Smith + PI,1,1.57785,3,1,1.24286
+60,Smith + PID,1,1.60008,2.69,1,1.1218
+60,PID pela regra SIMC,1,1.87758,1.93,1,1.14584
+120,PID sem refazer a sintonia,0,nan,nan,nan,nan
+120,Smith com os ganhos sem tempo morto,1,2.17367,1.25,1,0.854472
+120,PID,1,1.59999,2.51,1,1.18579
+120,Smith + PI,1,1.6,2.78,1,1.0773
+120,Smith + PID,1,1.60014,2.35,1,1.0266
+120,PID pela regra SIMC,1,1.67963,2.18,1,1.13425
+240,PID sem refazer a sintonia,0,nan,nan,nan,nan
+240,Smith com os ganhos sem tempo morto,1,2.19764,0.25,0.23,0.815938
+240,PID,1,1.60011,2.26,1,1.13977
+240,Smith + PI,1,1.60013,2.33,1,1.03039
+240,Smith + PID,1,1.6001,2,1,0.989281
+240,PID pela regra SIMC,1,1.61237,2.17,1,1.13075
+480,PID sem refazer a sintonia,0,nan,nan,nan,nan
+480,Smith com os ganhos sem tempo morto,1,2.1086,0.13,0.12,0.812752
+480,PID,1,1.60012,2.04,1,1.12051
+480,Smith + PI,1,1.60001,2.11,1,1.03413
+480,Smith + PID,1,1.60011,1.81,1,0.993311
+480,PID pela regra SIMC,1,1.59453,2.16,1,1.17806
+960,PID sem refazer a sintonia,0,nan,nan,nan,nan
+960,Smith com os ganhos sem tempo morto,1,2.17532,0.05,0.05,0.829114
+960,PID,1,1.6001,1.83,1,1.11379
+960,Smith + PI,1,1.60007,2.01,1,1.06571
+960,Smith + PID,1,1.60012,1.77,1,1.02099
+960,PID pela regra SIMC,1,1.591,2.15,1,1.27992
