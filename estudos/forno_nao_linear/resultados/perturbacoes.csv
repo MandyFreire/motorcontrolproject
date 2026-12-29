@@ -1,0 +1,37 @@
+perturbacao,T,controlador,desvio_max_C,IAE,ISE,ITAE,volta_a_1C_s
+"porta entreaberta, perda 30 % maior",300,PID fixo,1.86622,1126.78,813.0,1071890.0,251
+"porta entreaberta, perda 30 % maior",300,PID por tabela,2.00784,1942.95,1362.48,2910990.0,286
+"porta entreaberta, perda 30 % maior",300,Fuzzy no erro,0.757859,63.9759,27.2967,7128.86,0
+"porta entreaberta, perda 30 % maior",300,Fuzzy no erro e na temperatura,0.920709,98.4656,53.6746,12147.2,0
+"porta entreaberta, perda 30 % maior",300,PID sintonizado a frio,2.1176,3088.32,2382.38,6025320.0,348
+"porta entreaberta, perda 30 % maior",300,PID sintonizado a quente,9.46216,27926.7,174762.0,89614900.0,inf
+"porta entreaberta, perda 30 % maior",600,PID fixo,4.36532,4901.15,10491.4,5528020.0,1692
+"porta entreaberta, perda 30 % maior",600,PID por tabela,6.54706,2195.02,7578.45,754093.0,632
+"porta entreaberta, perda 30 % maior",600,Fuzzy no erro,1.99784,299.727,275.707,70071.5,228
+"porta entreaberta, perda 30 % maior",600,Fuzzy no erro e na temperatura,4.43403,455.145,1311.03,43813.6,120
+"porta entreaberta, perda 30 % maior",600,PID sintonizado a frio,4.94727,13100.8,37006.8,27467200.0,5041
+"porta entreaberta, perda 30 % maior",600,PID sintonizado a quente,8.05117,1894.02,8592.62,489215.0,592
+"porta entreaberta, perda 30 % maior",900,PID fixo,9.71736,14497.4,80964.8,18168200.0,3144
+"porta entreaberta, perda 30 % maior",900,PID por tabela,17.1252,2832.23,33957.0,363081.0,310
+"porta entreaberta, perda 30 % maior",900,Fuzzy no erro,5.79971,3250.57,5488.57,6049080.0,668
+"porta entreaberta, perda 30 % maior",900,Fuzzy no erro e na temperatura,11.5533,1284.95,9604.15,162513.0,271
+"porta entreaberta, perda 30 % maior",900,PID sintonizado a frio,12.0536,37304.5,285356.0,81970800.0,inf
+"porta entreaberta, perda 30 % maior",900,PID sintonizado a quente,17.0321,2796.67,33273.2,357390.0,308
+queda de 15 % na potência,300,PID fixo,0.624145,662.395,205.382,751887.0,0
+queda de 15 % na potência,300,PID por tabela,0.698257,1135.45,383.432,1891010.0,0
+queda de 15 % na potência,300,Fuzzy no erro,0.109389,26.6357,1.95619,5309.05,0
+queda de 15 % na potência,300,Fuzzy no erro e na temperatura,0.168747,40.6744,4.71853,8299.68,0
+queda de 15 % na potência,300,PID sintonizado a frio,0.775797,1800.39,727.861,3783120.0,0
+queda de 15 % na potência,300,PID sintonizado a quente,9.51445,21903.2,129350.0,82387000.0,inf
+queda de 15 % na potência,600,PID fixo,2.15257,2883.22,3522.96,3402680.0,1156
+queda de 15 % na potência,600,PID por tabela,3.10901,1280.55,2320.66,508603.0,506
+queda de 15 % na potência,600,Fuzzy no erro,0.444294,118.445,34.3869,24503.6,0
+queda de 15 % na potência,600,Fuzzy no erro e na temperatura,1.37437,225.833,168.587,46107.4,132
+queda de 15 % na potência,600,PID sintonizado a frio,2.69551,7704.26,12740.7,16496600.0,3438
+queda de 15 % na potência,600,PID sintonizado a quente,3.64849,1122.65,2250.08,418768.0,500
+queda de 15 % na potência,900,PID fixo,5.7502,8533.82,28222.0,10792000.0,2484
+queda de 15 % na potência,900,PID por tabela,9.08547,1716.89,11296.9,274666.0,321
+queda de 15 % na potência,900,Fuzzy no erro,1.52416,1645.23,735.948,4137540.0,302
+queda de 15 % na potência,900,Fuzzy no erro e na temperatura,5.75818,999.222,2961.8,602657.0,301
+queda de 15 % na potência,900,PID sintonizado a frio,7.17326,22057.3,100289.0,48744500.0,inf
+queda de 15 % na potência,900,PID sintonizado a quente,9.02428,1689.59,11054.0,267688.0,318

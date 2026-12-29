@@ -25,9 +25,13 @@ treinada para reproduzir a saída do PID sintonizado.
   estão registradas em `metricas.md`.
 - **Menos overshoot não é melhor desempenho.** A pior rede (semente 4) tem 0 % de
   overshoot contra 0,12 % do PID, mas acomoda mais devagar (1,04 s contra 0,98 s) e
-  tem IAE maior. O erro de aproximação funcionou como uma redução de ganho. Se alguém
-  medir "X % menos overshoot" num clone, a explicação mais provável é essa, e ela só
-  aparece quando se olham as outras métricas.
+  tem IAE maior. A causa é o travamento do integrador: a rede pede 12,003 V em uma única
+  amostra, passa do limite de 12 V, e o anti-windup congela o integrador ali. O PID chega
+  a 11,9996 V e não congela. Com os congelamentos do PID, a mesma rede volta a 0,13 % e
+  0,98 s. O PID com o congelamento da rede vai a 0 % e 1,04 s. O teste completo, com 100
+  redes, está em [`estudos/saturacao_clones`](../estudos/saturacao_clones/nota.md). Se
+  alguém medir "X % menos overshoot" num clone, vale olhar as outras métricas e conferir
+  se a saturação mudou.
 - **Fora do envelope de treino, a rede falha.** Com 10 episódios, uma divisão deixou a
   validação com saídas abaixo do mínimo visto no treino, e o erro subiu de ~0,001 para
   0,45 V. Redes ReLU extrapolam mal. O PID não tem esse problema.
