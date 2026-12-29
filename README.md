@@ -1,5 +1,7 @@
 # Controle de Velocidade de Motor DC: PID, Fuzzy PI e Rede Neural
 
+**Primeira vez por aqui?** Comece pelo [COMECE_AQUI.md](COMECE_AQUI.md). Em 10 minutos, só com Python, você põe três controladores para disputar o mesmo motor.
+
 Comparação reprodutível de três controladores de velocidade para motor DC: simulação com
 a mesma planta, o mesmo período de amostragem, a mesma saturação e o **mesmo critério de
 sintonia** para todos, e firmware para Arduino Uno que executa **as mesmas leis de
