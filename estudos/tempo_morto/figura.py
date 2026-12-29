@@ -41,8 +41,8 @@ def respostas():
     for L, cor in ((30, "#9ec5f4"), (60, "#257de0"), (120, "#103f73")):
         y = s[f"degrau|{L}|{velho}"][:, 0]
         a.plot(np.arange(len(y)) * 5, y, color=cor, lw=2, label=f"atraso de {L} s")
-    a.legend(frameon=False, labelcolor=SEC, ncol=3, loc="lower right")
-    a.set(xlim=(0, 3400), ylim=(490, 730))
+    a.legend(frameon=False, labelcolor=SEC, ncol=3, loc="lower right", fontsize=9)
+    a.set(xlim=(0, 3400), ylim=(460, 730))
     titulo(a, "PID ajustado sem tempo morto, com o atraso crescendo")
     for a, ch, nomes in ((ax[0, 1], "degrau", (smith_velho, pid, spid)), (ax[1, 0], "porta", (smith_velho, pid, spid))):
         for n in nomes:
