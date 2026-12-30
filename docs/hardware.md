@@ -19,6 +19,22 @@ chamava o resultado de RPM, sem nenhum sensor ligado em A0.
 
 Versão vetorial: [`esquema_ligacao.svg`](esquema_ligacao.svg).
 
+### Esquema elétrico
+
+![Esquema elétrico da bancada](esquema_eletrico.png)
+
+Para imprimir em A3: [`esquema_eletrico.pdf`](esquema_eletrico.pdf). Versão vetorial:
+[`esquema_eletrico.svg`](esquema_eletrico.svg). Gerado por
+[`esquema_eletrico.py`](esquema_eletrico.py), que também confere se há ponta solta ou curto
+entre as ligações do desenho (`pip install schemdraw matplotlib`).
+
+- **Em preto:** as mesmas ligações do esquema acima e da tabela abaixo.
+- **Em azul:** proteção e medição sugeridas (fusível, botão de emergência, resistor em ENA,
+  capacitores e pontos para amperímetro e voltímetro).
+- **Com asterisco:** suposições, a confirmar com o modelo real do motor, do encoder e da fonte.
+
+A montagem ainda não foi feita nem ensaiada.
+
 | L298N / encoder | Arduino | Por quê |
 |---|---|---|
 | ENA | D9 (PWM, Timer1) | **retire o jumper de ENA**, senão o PWM não tem efeito |

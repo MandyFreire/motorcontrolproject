@@ -23,6 +23,8 @@ anterior. Tempo estimado: 2 a 3 horas na primeira vez.
 Siga o esquema abaixo e a tabela de [`hardware.md`](hardware.md).
 
 ![Esquema de ligação](esquema_ligacao.png)
+
+O [esquema elétrico](esquema_eletrico.pdf) traz também a proteção e os pontos de medição.
  Três pontos causam a maioria das falhas:
 
 1. **Jumper de ENA retirado.** ENA vai no pino D9.
