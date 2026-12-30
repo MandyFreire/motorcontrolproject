@@ -1,0 +1,8 @@
+a,b,razao_iae,ic_inf,ic_sup,a_ganha_em
+sugeno3_g,pid_g,0.976772,0.97201,0.981389,605
+sugeno2_g,pi_g,0.979555,0.977285,0.981849,689
+sugeno2_g,pid_g,1.05496,1.05175,1.05809,107
+sugeno3_g,mamdani_pub,0.585271,0.58113,0.589339,1000
+sugeno3_g,pid_pub,0.774837,0.769897,0.779713,1000
+pid_g,pid_pub,0.793262,0.787186,0.798784,990
+mamdani_pub,pid_pub,1.32389,1.31724,1.33047,2

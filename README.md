@@ -73,7 +73,7 @@ dashboard/realtime_plot.py  gráfico em tempo real e gravação do log em CSV
 results/ctms/               resultados publicados (métricas, ganhos, pesos, figuras)
 tests/                      testes automatizados, inclusive paridade C x Python
 docs/                       teoria, hardware, ML
-estudos/                    clones e saturação, malhas em sequência, custo x erro, forno não linear, tempo morto
+estudos/                    clones e saturação, malhas em sequência, custo x erro, forno não linear, tempo morto, fuzzy projetado
 auditoria/                  auditoria da versão anterior e script que a reproduz
 ```
 
