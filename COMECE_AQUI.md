@@ -76,4 +76,4 @@ Os ganhos do repositório são de um motor didático e **não servem para o seu*
 - [README.md](README.md), com a tabela completa e a leitura dos resultados
 - [Comparação de sintonia](docs/comparacao_sintonia.md), a conta feita à mão contra o otimizador
 - [Auditoria](auditoria/AUDITORIA.md), o que estava errado na primeira versão e como foi descoberto
-- [`estudos/`](estudos), os estudos que nasceram daqui: clones e saturação, malhas em sequência, custo contra erro, forno não linear, tempo morto e fuzzy projetado
+- [`estudos/`](estudos), os estudos que nasceram daqui: clones e saturação, malhas em sequência, custo contra erro, forno não linear, tempo morto, fuzzy projetado e treino por reforço

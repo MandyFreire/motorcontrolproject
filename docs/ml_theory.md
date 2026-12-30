@@ -45,13 +45,16 @@ treinada para reproduzir a saída do PID sintonizado.
   estado além dos do PID. No cenário J ×2, ela se comporta como o PID clonado, porque é
   o PID clonado.
 - **Não supera o PID que imitou.** Por construção, o melhor resultado possível é igualá-lo.
+- **Não controla o motor girando ao contrário.** O treino só teve referências positivas. Com alvo de
+  −60 % a rede para em −23 % (medido em [`estudos/reforco`](../estudos/reforco/nota.md), seção 6.5).
 
 ## Quando faria sentido usar ML aqui
 
 - **Controle adaptativo** de verdade: estimar parâmetros online (mínimos quadrados
   recursivos, MRAC) ou reajustar ganhos por agendamento (*gain scheduling*).
 - **Aprendizado por reforço** com a planta identificada como simulador, comparado contra
-  o PID sob o mesmo custo, e com garantias de estabilidade discutidas.
+  o PID sob o mesmo custo, e com garantias de estabilidade discutidas. Feito em simulação em
+  [`estudos/reforco`](../estudos/reforco/nota.md).
 - **Compensar não linearidades** que o PID não trata (zona morta da L298N, atrito de
   Coulomb), com uma rede em paralelo ao PID, e não no lugar dele.
 
